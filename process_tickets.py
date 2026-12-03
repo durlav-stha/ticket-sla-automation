@@ -48,7 +48,7 @@ def validate_minutes(minutes_text):
     except ValueError:
         return None, "Invalid minutes_spent"
 
-    if minutes < 0:
+    if minutes <= 0:
         return None, "Minutes must be positive"
 
     return minutes, None

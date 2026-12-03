@@ -1,0 +1,6 @@
+{
+  "service_desk": "Northgate Campus IT",
+  "sla_limit_minutes": 180,
+  "quick_limit": 30,
+  "standard_limit": 120
+}

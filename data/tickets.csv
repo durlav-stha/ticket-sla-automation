@@ -1,0 +1,11 @@
+ticket_id,department,minutes_spent,priority,status
+TK101,Admissions,25,Low,Resolved
+TK102,Finance,95,Medium,Resolved
+TK103,Library,,Medium,Resolved
+TK104,Admissions,forty,Low,Resolved
+TK105,HR,-15,High,Resolved
+TK106,Finance,210,High,Resolved
+TK107,Library,45,Low,Open
+,HR,30,Low,Resolved
+TK109,IT Operations,180,High,Resolved
+TK110,Admissions,0,Low,Resolved
